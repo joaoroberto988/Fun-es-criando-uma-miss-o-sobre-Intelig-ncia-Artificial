@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🤖 Missão IA: Funções</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Toast de conquista -->
+    <div class="achievement-toast" id="achievementToast">
+        <div class="toast-title">🏆 Conquista!</div>
+        <div class="toast-sub" id="toastMessage"></div>
+    </div>
+
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span>🧠</span>
+                <h1>Missão IA: Funções</h1>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <span>⭐</span>
+                    <span>XP:</span>
+                    <span id="xpValue">0</span>
+                </div>
+                <div class="stat">
+                    <span>🎯</span>
+                    <span>Missões:</span>
+                    <span id="missionsCompleted">0</span>/4
+                </div>
+                <div class="stat">
+                    <span>📊</span>
+                    <span>Nível:</span>
+                    <span id="levelValue">Recruta</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Layout principal -->
+        <div class="main">
+            <!-- Sidebar -->
+            <aside class="sidebar" id="sidebar">
+                <h3>📋 Missões</h3>
+            </aside>
+
+            <!-- Centro -->
+            <div class="center">
+                <!-- Descrição -->
+                <div class="description" id="missionDescription">
+                    <h2 id="missionTitle">Selecione uma missão</h2>
+                    <p id="missionText">Clique em uma missão no menu lateral para começar.</p>
+                    <span class="signature" id="missionSignature" style="display:none;"></span>
+                </div>
+
+                <!-- Editor -->
+                <div class="editor-box">
+                    <div class="editor-header">
+                        <span>📝 editor.js</span>
+                        <span class="shortcut">Ctrl+Enter para executar</span>
+                    </div>
+                    <textarea id="codeEditor" placeholder="// Selecione uma missão primeiro..."></textarea>
+                    <div class="editor-actions">
+                        <button class="btn btn-run" id="btnRun">▶ Executar Missão</button>
+                        <button class="btn btn-hint" id="btnHint">💡 Dica</button>
+                        <button class="btn btn-reset" id="btnReset">↺ Resetar</button>
+                        <span class="auto-save" id="autoSaveIndicator"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Console -->
+            <div class="output-panel">
+                <div class="output-header">🤖 Console da IA</div>
+                <div class="output-content" id="outputContent">
+                    <div class="ai-msg">Bem-vindo(a)! Selecione uma missão para começar.</div>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="overallProgress" style="width:0%"></div>
+                    </div>
+                    <span>Progresso geral</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
